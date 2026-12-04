@@ -1,0 +1,2 @@
+GSAP 3.13.0 e ScrollTrigger 3.13.0 são distribuídos sob a licença GSAP Standard.
+https://gsap.com/standard-license/

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Adicione Sitemap: https://DOMINIO/PREFIXO/sitemap.xml após definir o endereço final.
